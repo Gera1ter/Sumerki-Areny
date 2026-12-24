@@ -2,10 +2,10 @@
 
 **Командная арена с шахтами, картами способностей, сменой дня и ночи.**
 
-Актуальная версия — **бета 0.17.1 (Godot)**, визуальное обновление персонажей, одежды, экипировки и материалов.
+Актуальная версия — **бета 0.17.2 (Godot)**, исправления кистей, одежды, визуального положения и объёма экипировки.
 
 - [Открыть обновлённый сайт игры](https://gera1ter.github.io/Sumerki-Areny/) — скриншоты, изменения, правила, управление.
-- [Скачать версию 0.17.1](https://github.com/Gera1ter/Sumerki-Areny/releases/tag/v0.17.1) — сборки Windows x64, macOS Universal и Linux x86_64.
+- [Скачать версию 0.17.2](https://github.com/Gera1ter/Sumerki-Areny/releases/tag/v0.17.2) — сборки Windows x64, macOS Universal и Linux x86_64.
 - [Предыдущие релизы](https://github.com/Gera1ter/Sumerki-Areny/releases).
 - [Задача проекта](https://github.com/Gera1ter/Sumerki-Areny/issues/1).
 
